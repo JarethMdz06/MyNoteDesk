@@ -156,7 +156,7 @@ del ecosistema .NET.
 
 MyNoteDesk se encuentra publicada oficialmente en Microsoft Store y está disponible para su descarga en dispositivos con Microsoft Windows.
 
-(https://img.shields.io/badge/Microsoft_Store-Descargar_MyNoteDesk-0078D4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9NDRSWG26344)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Descargar_MyNoteDesk-0078D4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9NDRSWG26344)
 
 
 <!-- Sustituir por el enlace directo oficial de MyNoteDesk -->
