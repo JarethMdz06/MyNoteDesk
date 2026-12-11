@@ -27,12 +27,6 @@ La aplicación ofrece un entorno de trabajo intuitivo, moderno y
 personalizable, permitiendo a los usuarios gestionar sus actividades
 sin interrumpir su flujo de trabajo.
 
-MyNoteDesk es un proyecto de desarrollo colaborativo creado por
-[Jareth Heriberto Flores Méndez](https://github.com/JarethMdz06)
-y [Mauricio Daniel Lecciur Pérez](https://github.com/lecciur),
-integrando conocimientos de ingeniería de software, diseño de
-interfaces gráficas, persistencia de datos y servicios en la nube.
-
 ---
 
 ## 📌 Estado del proyecto
@@ -42,9 +36,6 @@ interfaces gráficas, persistencia de datos y servicios en la nube.
 - ✅ Disponible para Microsoft Windows.
 - ✅ Desarrollo colaborativo.
 - ✅ Interfaz gráfica personalizable.
-- 🔄 Mantenimiento y mejora continua.
-- 🔄 Integración con Google Drive en proceso de estabilización.
-
 ---
 
 ## 🚀 Funcionalidades principales
@@ -132,17 +123,9 @@ interfaces gráficas, persistencia de datos y servicios en la nube.
 
 ## ⚙️ Características técnicas
 
-El desarrollo de MyNoteDesk incorpora diferentes conceptos
-y prácticas de ingeniería de software:
+El desarrollo de MyNoteDesk incorpora:
 
-- Programación orientada a objetos (POO).
-- Programación dirigida por eventos.
 - Administración de ventanas independientes.
-- Comunicación entre componentes de la aplicación.
-- Creación dinámica de elementos de interfaz.
-- Gestión de estados visuales.
-- Persistencia local de información.
-- Personalización dinámica de interfaces gráficas.
 - Consumo e integración de servicios mediante API.
 - Autenticación y autorización mediante OAuth 2.0.
 - Protección de información sensible.
@@ -176,7 +159,7 @@ MyNoteDesk se encuentra publicada oficialmente en Microsoft Store.
 La aplicación puede ser localizada mediante su nombre
 en la tienda oficial de aplicaciones de Microsoft.
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-MyNoteDesk-0078D4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/search?query=MyNoteDesk)
+[![Microsoft Store](https://apps.microsoft.com/detail/9NDRSWG26344?hl=neutral&gl=MX&ocid=pdpshare)
 
 <!-- Sustituir por el enlace directo oficial de MyNoteDesk -->
 
@@ -214,11 +197,6 @@ realizan otras actividades.
 ---
 
 ## 👨‍💻 Equipo de desarrollo
-
-MyNoteDesk fue diseñado y desarrollado mediante la
-colaboración de ambos desarrolladores, integrando
-conocimientos técnicos y creativos para la construcción
-de una aplicación de escritorio.
 
 <div align="center">
 
@@ -265,33 +243,23 @@ de una aplicación de escritorio.
 
 ---
 
-## 🔒 Código fuente y propiedad intelectual
+## 🔒 Código fuente
 
 El código fuente completo de MyNoteDesk se mantiene
-en un repositorio privado administrado por sus desarrolladores.
+en un repositorio privado.
 
 Este repositorio público tiene fines exclusivamente
-informativos, documentales y de portafolio profesional.
+informativos.
 
 Su propósito es presentar las funcionalidades,
 tecnologías utilizadas, características técnicas
 y resultados del desarrollo de la aplicación.
 
-La publicación de este repositorio no implica la
-distribución pública del código fuente ni el otorgamiento
-de una licencia para su reproducción o modificación.
-
 ---
 
 ## 📈 Desarrollo y mantenimiento
 
-MyNoteDesk es un proyecto de software en evolución,
-orientado a la mejora continua de sus funcionalidades,
-rendimiento, estabilidad y experiencia de usuario.
-
-Las futuras actualizaciones estarán enfocadas en
-fortalecer las capacidades de organización,
-personalización e integración con servicios externos.
+Valoramos tus comentarios, sugerencias y opiniones. Cada aportación será tomada en cuenta para la mejora continua de MyNoteDesk, con el objetivo de ofrecer una aplicación más funcional, estable y adaptada a las necesidades de los usuarios usuarios.
 
 ---
 
