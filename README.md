@@ -154,12 +154,10 @@ del ecosistema .NET.
 
 ## 📦 Microsoft Store
 
-MyNoteDesk se encuentra publicada oficialmente en Microsoft Store.
+MyNoteDesk se encuentra publicada oficialmente en Microsoft Store y está disponible para su descarga en dispositivos con Microsoft Windows.
 
-La aplicación puede ser localizada mediante su nombre
-en la tienda oficial de aplicaciones de Microsoft.
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Descargar_MyNoteDesk-0078D4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9NDRSWG26344)
 
-[![Microsoft Store](https://apps.microsoft.com/detail/9NDRSWG26344?hl=neutral&gl=MX&ocid=pdpshare)
 
 <!-- Sustituir por el enlace directo oficial de MyNoteDesk -->
 
@@ -170,15 +168,22 @@ en la tienda oficial de aplicaciones de Microsoft.
 A continuación se presentan las principales interfaces
 y funcionalidades de MyNoteDesk.
 
-<!-- Agregar capturas de la ventana principal -->
+<img width="1195" height="813" alt="Screenshot 2026-12-09 110850" src="https://github.com/user-attachments/assets/a9fe6476-a063-481a-9c89-d728e6a46e34" />
 
-<!-- Agregar capturas de la creación de tareas -->
+<img width="1203" height="783" alt="Screenshot 2026-12-09 111530" src="https://github.com/user-attachments/assets/f5cd566b-5fe6-473c-ac39-bc7ae4bc9f1f" />
 
-<!-- Agregar capturas de las notas flotantes -->
+<img width="1194" height="782" alt="Screenshot 2026-12-09 111556" src="https://github.com/user-attachments/assets/7fc7e256-a739-4927-8cc1-2832a6e43be5" />
 
-<!-- Agregar capturas del modo oscuro -->
+<img width="1196" height="782" alt="Screenshot 2026-12-09 111608" src="https://github.com/user-attachments/assets/1ddc3f53-f461-427d-a854-5a0792ec3048" />
 
-<!-- Agregar capturas de las configuraciones -->
+<img width="328" height="348" alt="Screenshot 2026-12-09 111623" src="https://github.com/user-attachments/assets/f5f867eb-d820-401c-918e-213aeb1e3f87" />
+
+<img width="306" height="230" alt="Screenshot 2026-12-09 111656" src="https://github.com/user-attachments/assets/a7df7cb4-ab6c-4c88-a7fa-dbd95552e054" />
+
+<img width="1195" height="782" alt="Screenshot 2026-12-09 111721" src="https://github.com/user-attachments/assets/fed80a03-ff0b-40d3-bdad-9255ee22fe33" />
+
+<img width="1198" height="818" alt="Screenshot 2026-12-09 111752" src="https://github.com/user-attachments/assets/35128544-33f7-466f-9fc0-8c48e506d8ac" />
+
 
 ---
 
@@ -259,7 +264,7 @@ y resultados del desarrollo de la aplicación.
 
 ## 📈 Desarrollo y mantenimiento
 
-Valoramos tus comentarios, sugerencias y opiniones. Cada aportación será tomada en cuenta para la mejora continua de MyNoteDesk, con el objetivo de ofrecer una aplicación más funcional, estable y adaptada a las necesidades de los usuarios usuarios.
+Valoramos los comentarios, sugerencias y opiniones. Cada aportación será tomada en cuenta para la mejora continua de MyNoteDesk, con el objetivo de ofrecer una aplicación más funcional, estable y adaptada a las necesidades de los usuarios usuarios.
 
 ---
 
@@ -275,7 +280,6 @@ Valoramos tus comentarios, sugerencias y opiniones. Cada aportación será tomad
 
 [Mauricio Daniel Lecciur Pérez](https://github.com/lecciur)
 
-**All rights reserved.**
 
 Made with C#, .NET and WPF.
 
